@@ -1,4 +1,3 @@
-# Timer
 The timer module is a customizable turn timer. 
 ## Customization
 A timer for a game is built out of a series of turns. Each turn, of which there can be multiple types (e.g., Normal and Lunch), is built up of phases, each with a specific name and length in minutes. Phases can also be designated as minor, which hides them from the phase list in the main view of the timer (saving space). Turns are then stacked together to build the timer for the whole game.
