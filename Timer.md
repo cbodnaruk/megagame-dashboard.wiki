@@ -2,6 +2,8 @@ The timer module is a customizable turn timer.
 ## Customization
 A timer for a game is built out of a series of turns. Each turn, of which there can be multiple types (e.g., Normal and Lunch), is built up of phases, each with a specific name and length in minutes. Phases can also be designated as minor, which hides them from the phase list in the main view of the timer (saving space). Turns are then stacked together to build the timer for the whole game.
 
+The timer is run simultaneously on the server and in the client browser. This allows for timers to remain synchronised across devices (through periodic synchronisation checks), but also allows for internet connectivity to stutter without affecting the timer. 
+
 ### Styling (to be implemented soon)
 The main timer view can be styled in the Custom CSS input in the dashboard preferences using the following selectors:
 * `.cturn` - the text showing the current turn
