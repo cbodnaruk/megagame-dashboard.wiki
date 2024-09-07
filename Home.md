@@ -13,7 +13,7 @@ There are two slots available for visible modules (i.e. modules such as Audio do
 
 ## Modules
 There are currently three modules available:
-* [Timer](/timer) - a customizable turn timer
+* [[Timer]] - a customizable turn timer
 * Newsfeed - a live newsfeed for announcements or media teams
 * Numbers - live updating number or statistic displays
 
