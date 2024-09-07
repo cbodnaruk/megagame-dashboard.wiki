@@ -8,9 +8,6 @@ Megagame dashboards are identified by dashboard IDs, which start with `d` (for d
 ### Setting up a dashboard
 To get a new dashboard ID on [megagame.space](megagame.space) for your game, contact Carl on Discord or at `hello@megagame.space`. The service is and will remain free, but once the app is more finished and being used more widely we will accept assistance for server running costs.
 
-### Styling (to be implemented)
-[[Custom Styling]] can be applied using the `css` input box in the [Dashboard Preferences](#dashboard-preferences). Details on specific selectors can be found on the pages for each module in this wiki.
-
 ## Dashboard Preferences
 Dashboard preferences affect the overall look and customization of the dashboard, such as the tab title, heading, subheading and logo. 
 
@@ -20,6 +17,9 @@ The option to turn off the header in the main view is useful for embedding the d
 
 ### Slots
 There are two slots available for visible modules (i.e. modules such as Audio do not take up a slot). This is largely due to space limitations - any more information looks cluttered, especially on a screen across a room. This might change in future (e.g. having multiple views on different screens).
+
+### Styling (to be implemented)
+[[Custom Styling]] can be applied using the `css` input box in the [Dashboard Preferences](#dashboard-preferences). Details on specific selectors can be found on the pages for each module in this wiki.
 
 ## Modules
 There are currently three modules available:
