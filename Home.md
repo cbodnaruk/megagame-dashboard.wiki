@@ -29,3 +29,4 @@ There are currently three modules available:
 
 There are some modules coming soon:
 * [[Audio]] - audio cues for phase/turn changes
+* [[Subtimer]] - short, unsynced countdown timer
