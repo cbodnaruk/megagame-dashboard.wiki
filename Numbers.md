@@ -7,7 +7,7 @@ The numbers module has one global setting in the dashboard preferences, toggling
 * Wiggle - this randomly changes the number up or down by 2 on each refresh. This can add some realism to a stock ticker or some value that would in real life change slightly over time
 * Separator group - the number on the bottom right represents the number's separator group. Each number in the same group will appear together, with a gap between sets of numbers.
 
-## Styling (to be implemented)
+## Styling
 The main numbers view can be styled in the Custom CSS input in the dashboard preferences using the following selectors:
 * `.number_name` - the text of each number block's name. Colour values here will be overridden by a number's selected colour.
 * `.number_value` - the number values. Colour values here will be overridden by a number's selected colour.
