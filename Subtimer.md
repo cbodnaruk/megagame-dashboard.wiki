@@ -11,7 +11,7 @@ There are four main points of customization for the Subtimer. These settings are
 ### Pass/Fail
 The Subtimer can be set to have two resolutions, a pass and a fail, or just a "timeout" resolution. Checking the Pass/Fail box in the Subtimer settings will change the control below the Subtimer to a Pass and a Fail button (text customizable in future), and allow for two different audio cues. The timer will Fail on a timeout.
 
-### Styling (to be implemented soon)
+## Styling
 The Subtimer can be styled in the Custom CSS input in the dashboard preferences using the following selectors:
 * `#subtimer_start_button` - the start button, covers the shape, color, and size of the button, and the font of any text
 * `#subtimer_view` - the text of the Subtimer while running, including both the time and the heading text
