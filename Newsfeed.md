@@ -2,7 +2,7 @@ The newsfeed module provides a live (once/minute) updating text feed for announc
 ## Behaviour
 The main newsfeed view automatically updates once a minute, loading any new posts. Posts can be edited or deleted from the administration panel. Edited posts are permanently changed, but deleted posts are still stored in the server database and are theoretically able to be retrieved (manually by someone with access to the server console). The newsfeed administration panel tries to automatically refresh after a new post is made, but might do so before the post is saved in the database. As such, it is possible that a post will disappear when posting, but reappear upon refreshing the page manually. Try this before posting twice.
 
-## Styling (to be implemented soon)
+## Styling
 The main newsfeed view can be styled in the Custom CSS input in the dashboard preferences using the following selectors:
 * `.text` - the text of the posts
 * `.time` - the timestamp below the post
