@@ -4,7 +4,7 @@ A timer for a game is built out of a series of turns. Each turn, of which there 
 
 The timer is run simultaneously on the server and in the client browser. This allows for timers to remain synchronised across devices (through periodic synchronisation checks), but also allows for internet connectivity to stutter without affecting the timer. 
 
-### Styling (to be implemented soon)
+## Styling
 The main timer view can be styled in the Custom CSS input in the dashboard preferences using the following selectors:
 * `.cturn` - the text showing the current turn
 * `.cphase` - the text showing the current phase
