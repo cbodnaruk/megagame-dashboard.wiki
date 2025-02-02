@@ -1,4 +1,4 @@
-Welcome to the megagame dashboard wiki! This wiki has user guides and documentation for both [megagame.space](megagame.space) and self-hosted copies of the app.
+Welcome to the megagame dashboard wiki! This wiki has user guides and documentation for both [megagame.space](megagame.space) and self-hosted copies of the app. The website has been used for running games in now in Melbourne, Sydney, and Canberra. Some screenshots from the site and photos of it in action can be found in the [[Gallery]].
 
 
 ## General Setup
