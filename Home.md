@@ -1,4 +1,4 @@
-Welcome to the megagame dashboard wiki! This wiki has user guides and documentation for both [megagame.space](megagame.space) and self-hosted copies of the app. The website has been used for running games in now in Melbourne, Sydney, and Canberra. Some screenshots from the site and photos of it in action can be found in the [[Gallery]].
+Welcome to the megagame dashboard wiki! This wiki has user guides and documentation for both [megagame.space](https://megagame.space) and self-hosted copies of the app. The website has been used for running games in now in Melbourne, Sydney, and Canberra. Some screenshots from the site and photos of it in action can be found in the [[Gallery]].
 
 
 ## General Setup
@@ -6,7 +6,7 @@ Welcome to the megagame dashboard wiki! This wiki has user guides and documentat
 Megagame dashboards are identified by dashboard IDs, which start with `d` (for dashboard, of course). Each dashboard has two main pages, the main view and the administration panel. The main view can be put up on a projector or main screen, or accessed directly by players. The administration panel, accessed either by the button on the main view or by navigating directly to `megagame.space/[your_dash_id]/admin` allows for the live control of modules as well as the initial setup for your game.
 
 ### Setting up a dashboard
-The organisation admin panel at [megagame.space/org](megagame.space/org) allows you to manage your organisations dashboards and uploaded files (for logos and audio cues etc). Creating a new dashboard is straightforward, and then setup can be completed in that new dashboard's admin panel. To register a new organisation contact Carl on Discord or at [hello@megagame.space](mailto:hello@megagame.space).
+The organisation admin panel at [megagame.space/org](https://megagame.space/org) allows you to manage your organisations dashboards and uploaded files (for logos and audio cues etc). Creating a new dashboard is straightforward, and then setup can be completed in that new dashboard's admin panel. To register a new organisation contact Carl on Discord or at [hello@megagame.space](mailto:hello@megagame.space).
 
 ## Dashboard Preferences
 Dashboard preferences affect the overall look and customization of the dashboard, such as the tab title, heading, subheading and logo. 
