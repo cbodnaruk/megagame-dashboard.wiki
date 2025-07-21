@@ -1,4 +1,4 @@
-The Subtimer module is a shorter, unsynced version of the [[Timer]] module. It has a single countdown timer started manually (independently of the main timer). It was originally developed for the two minute jump mechanic in [So Say We All](https://sydneymegagamers.com/so-say-we-all/) by Justin Delaney and James Archer.
+The Subtimer module is a shorter, unsynced version of the [[Timer]] module. It has a single countdown timer started manually (independently of the main timer). It was originally developed for the two minute jump mechanic in _[So Say We All](https://sydneymegagamers.com/so-say-we-all/)_ by Justin Delaney and James Archer.
 ### Unsynced
 At this stage, the Subtimer is run only in the browser and does not speak to the server. This means that it is only run in the browser where it is started, and will not be synchronised across devices like the Timer.
 ## Customization
